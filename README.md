@@ -69,35 +69,35 @@ The script `Plots/plot_coester.py` itself reads these results and generates `coe
 
 ### Variations of cD and cE about the triton binding energy
 
->>>???
+**???**
 
 `UQ/uq_snm_gp.ipynb`
 
 Figure 7
 
-<<<???
+**???**
 
 Once `UQ/satprop_eval_GP_finalmodel.npz` is generated, the script `Plots/CornerPlots/cornerplots-GP.py` reads these results and generates `lecs_GP.pdf` and `prop_GP.pdf`, the second of which is Figure 8 in the paper.
 
 ### Calibrating 3D forces to empirical saturation properties with emulator uncertainties and propagating LEC uncertainties to the EOS
 
->>>???
+**???**
 
 `UQ/uq_snm_posterior.ipynb`
 
 Figure 11
 
-<<<???
+**???**
 
 Once `UQ/posterior_full_and_eval_SLK_finer_4000_20000_finalmodel.npz` is generated, the script `Plots/CornerPlots/cornerplots.py` reads these results and generates `lecs.pdf` and `prop.pdf`, which are Figures 9 and 10 in the paper.
 
->>>???
+**???**
 
 `UQ/uq_pnm_posterior.ipynb`
 
 Figure 12
 
-<<<???
+**???**
 
 Finally, the script `Models/Chiral/ham_expectation_values_posterior.py` reads the posterior samples from `UQ/posterior_full_and_eval_SLK_finer_4000_20000_finalmodel.npz` and computes the expectation values of various parts of the emulated Hamiltonian for the density specified in the `rho = ` line around line 636 of the script. The three density values used in Figure 13 in the paper are the minimum and maximum densities sampled (0.08 and 0.24 [fm^-3]) and the mean saturation density from the posterior samples (0.169 [fm^-3]) and lines for all three of these values are provided. Simply comment or uncomment the appropriate lines. The results are saved to `Models/Chiral/ModelFiles/expectation_values_n_<rho>_posterior.npz`.
 
