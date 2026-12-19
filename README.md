@@ -79,7 +79,7 @@ Figure 7
 
 Once `UQ/satprop_eval_GP_finalmodel.npz` is generated, the script `Plots/CornerPlots/cornerplots-GP.py` reads these results and generates `lecs_GP.pdf` and `prop_GP.pdf`, the second of which is Figure 8 in the paper.
 
-### Calibrating 3D forces to empirical saturation properties with emulator uncertainties and propagating LEC uncertainties to the EOS
+### Calibrating 3N forces to empirical saturation properties with emulator uncertainties and propagating LEC uncertainties to the EOS
 
 **???**
 
