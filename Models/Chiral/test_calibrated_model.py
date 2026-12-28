@@ -13,7 +13,6 @@ import jax
 
 # maximize JAX runtime performance, at the cost of compilation time
 jax.config.update("jax_optimization_level", "O3")
-jax.config.update("jax_exec_time_optimization_effort", 1.0)
 
 # enable 64-bit floats (for inference, or training on certain architectures)
 jax.config.update("jax_enable_x64", True)

@@ -16,7 +16,6 @@ jax.config.update("jax_platform_name", "cpu")
 
 # maximize JAX runtime performance, at the cost of compilation time (optional)
 jax.config.update("jax_optimization_level", "O3")
-jax.config.update("jax_exec_time_optimization_effort", 1.0)
 
 # configure JAX compilation cache (optional)
 # jax.config.update("jax_compilation_cache_dir", "/tmp/jax_cache")
