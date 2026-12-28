@@ -12,7 +12,46 @@ The technical/physics details for each of the scripts are described in the paper
 
 ## Installing
 
-TODO
+These installation instructions have been verified on Ubuntu 24.04 LTS and Ubuntu 26.04 LTS on x86 CPUs both with and without NVIDIA GPUs with Python versions 3.12 through 3.14. Code in this repository has run successfully on Apple Silicon on ARM. Other platforms (such as AMD GPUs) should work, owing to the cross-platform nature of JAX.
+
+### Virtual Environment
+
+Create a fresh virtual environment and activate it:
+
+```bash
+python3 -m venv pmm-imsrg-env
+source pmm-imsrg-env/bin/activate
+pip install --upgrade pip
+```
+
+#### CPU-Only Installation
+
+```bash
+pip install -r requirements-cpu.txt
+```
+
+#### NVIDIA GPU Installation
+
+```bash
+pip install -r requirements-cuda.txt
+```
+
+#### AMD GPU Installation
+
+```bash
+pip install -r requirements-rocm.txt
+```
+
+### A Note on Virtual Environments in Jupyter Notebooks
+
+To use the virtual environment in Jupyter notebooks, before launching Jupyter, run the following command to add the virtual environment to the list of available kernels:
+
+```bash
+python -m ipykernel install --user --name=pmm-imsrg-env --display-name="Python (pmm-imsrg-env)"
+```
+
+Then, in the Jupyter notebook, select the kernel named `Python (pmm-imsrg-env)`.
+
 
 ## Data Loading and Preprocessing
 
