@@ -614,7 +614,7 @@ print(M1)
 limit = None
 
 post_data = np.load(
-    "../UQ/posterior_full_and_eval_SLK_finer_4000_20000_finalmodel.npz",
+    "../../UQ/posterior_full_and_eval_SLK_finer_4000_20000_finalmodel.npz",
     allow_pickle=True,
 )
 LECs_post = post_data["theta_post"]
