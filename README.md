@@ -104,7 +104,7 @@ Data re-scaling is performed "just-in-time" and handled by the `Models/Chiral/sc
 
 `Models/Chiral/sample_saturation_points.py` uses the trained, conformalized PMM to emulate `s = inf` IMSRG results for 20,000 random samples of the 3N LECs considered in the paper. The distribution of these samples is uniform over the ranges specified around line 84 in the script. Running once with `cD_range=(-5.0, 5.0)`, `cE_range=(-5.0, 5.0)`, `D2_range=(-0.0, 0.0)`, and `F2_range=(-5.0, 5.0)` and once with `cD_range=(-5.0, 5.0)`, `cE_range=(-5.0, 5.0)`, `D2_range=(-0.0, 0.0)`, and `F2_range=(-0.0, 5.0)` (no other parameters changed) will save the necessary results to `Models/Chiral/ModelFiles/` to reproduce Figure 6 in the paper.
 
-The script `Plots/plot_coester.py` itself reads these results and generates `coester_plot.pdf`, which is Figure 6 in the paper.
+The script `Plot/Chiral/plot_coester.py` itself reads these results and generates `coester_plot.pdf`, which is Figure 6 in the paper.
 
 ### Variations of cD and cE about the triton binding energy
 
