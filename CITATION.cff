@@ -1,0 +1,70 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite both the archived release and the accompanying preprint below."
+type: software
+title: "PMM-IMSRG emulator for the nuclear equation of state with quantified uncertainties"
+# Uncomment and update these fields to match your GitHub repository and release tag:
+version: "1.0.0"
+date-released: "2026-12-31"
+repository-code: "https://github.com/Parametric-Matrix-Models/PMM-IMSRG-Reproduce"
+license: GPL-3.0+
+authors:
+  - given-names: "Patrick"
+    family-names: "Cook"
+    email: "cookpat4@msu.edu"
+    affiliation: "Facility for Rare Isotope Beams and Department of Physics and Astronomy, Michigan State University, East Lansing, MI 48824, USA"
+    orcid: "https://orcid.org/0000-0002-7934-5428"
+  - given-names: "Kang"
+    family-names: "Yu"
+    email: "yuk@frib.msu.edu"
+    affiliation: "Facility for Rare Isotope Beams and Department of Physics and Astronomy, Michigan State University, East Lansing, MI 48824, USA"
+    orcid: "https://orcid.org/0009-0005-1099-7697"
+  - given-names: "Christian"
+    family-names: "Drischler"
+    email: "drischler@ohio.edu"
+    affiliation: "Department of Physics and Astronomy, Ohio University, Athens, OH 45701, USA; Facility for Rare Isotope Beams, Michigan State University, East Lansing, MI 48824, USA"
+    orcid: "https://orcid.org/0000-0003-1534-6285"
+  - given-names: "Scott K."
+    family-names: "Bogner"
+    email: "bogner@frib.msu.edu"
+    affiliation: "Facility for Rare Isotope Beams and Department of Physics and Astronomy, Michigan State University, East Lansing, MI 48824, USA"
+    orcid: "https://orcid.org/0000-0003-1584-011X"
+keywords:
+  - "nuclear theory"
+  - "nuclear equation of state"
+  - "IMSRG"
+  - "parametric matrix models"
+  - "emulators"
+  - "uncertainty quantification"
+  - "conformal prediction"
+  - "chiral effective field theory"
+  - "Bayesian inference"
+preferred-citation:
+  type: article
+  status: preprint
+  title: "PMM-IMSRG emulator for the nuclear equation of state with quantified uncertainties"
+  authors:
+    - given-names: "Patrick"
+      family-names: "Cook"
+      orcid: "https://orcid.org/0000-0002-7934-5428"
+    - given-names: "Kang"
+      family-names: "Yu"
+      orcid: "https://orcid.org/0009-0005-1099-7697"
+    - given-names: "Christian"
+      family-names: "Drischler"
+      orcid: "https://orcid.org/0000-0003-1534-6285"
+    - given-names: "Scott K."
+      family-names: "Bogner"
+      orcid: "https://orcid.org/0000-0003-1584-011X"
+  year: 2026
+  month: 7
+  date-published: "2026-07-22"
+  doi: "10.48550/arXiv.2607.19773"
+  url: "https://arxiv.org/abs/2607.19773"
+  license: CC-BY-SA-4.0
+  identifiers:
+    - type: other
+      value: "arXiv:2607.19773"
+      description: "The arXiv preprint of the paper (nucl-th)."
+    - type: doi
+      value: "10.48550/arXiv.2607.19773"
+      description: "The arXiv-issued DOI for the preprint."
